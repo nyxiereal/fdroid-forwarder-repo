@@ -1,0 +1,7 @@
+requests
+PyYAML
+Pillow
+apkutils2
+androguard
+fastapi
+uvicorn

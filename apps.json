@@ -1,0 +1,74 @@
+{
+  "apps": [
+    {
+      "name": "KernelSU Next",
+      "repo": "KernelSU-Next/KernelSU-Next",
+      "description": "An advanced Kernel based root solution for Android",
+      "icon": "https://github.com/KernelSU-Next/KernelSU-Next/blob/next/assets/kernelsu_next.png?raw=true",
+      "categories": ["System"],
+      "license": "GPL-3.0-only"
+    },
+    {
+      "name": "InstallerX Revived",
+      "repo": "wxxsfxyzm/InstallerX-Revived",
+      "description": "wxxsfxyzm/InstallerX-Revived",
+      "icon": "https://raw.githubusercontent.com/wxxsfxyzm/InstallerX-Revived/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": ["System"],
+      "license": "GPL-3.0-only"
+    },
+    {
+      "name": "Aliucord Manager",
+      "repo": "Aliucord/Manager",
+      "description": "The new way to install Aliucord – in a user-friendly way",
+      "icon": "https://raw.githubusercontent.com/Aliucord/Manager/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": ["Internet"],
+      "license": "OSL-3.0-only"
+    },
+    {
+      "name": "Azahar Plus",
+      "repo": "AzaharPlus/AzaharPlus",
+      "description": "A fork of the Azahar 3DS emulator that restores some features",
+      "icon": "https://github.com/AzaharPlus/AzaharPlus/blob/AzaharPlus/dist/azahar.png?raw=true",
+      "categories": ["Multimedia"],
+      "license": "GPL-2.0-only"
+    },
+    {
+      "name": "GameHub Lite",
+      "repo": "Producdevity/gamehub-lite",
+      "description": "community-maintained modified version of GameHub for education purposes.",
+      "icon": "https://raw.githubusercontent.com/Producdevity/gamehub-lite/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": ["Games"],
+      "license": "MIT"
+    },
+    {
+      "name": "ReVanced Manager",
+      "repo": "ReVanced/revanced-manager",
+      "description": "Application to use ReVanced on Android",
+      "icon": "https://github.com/ReVanced/revanced-manager/blob/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png?raw=true",
+      "categories": ["System"],
+      "license": "GPL-3.0-only"
+    },
+    {
+      "name": "Shizuku",
+      "repo": "thedjchi/Shizuku",
+      "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
+      "icon": "https://raw.githubusercontent.com/RikkaApps/Shizuku/master/manager/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": ["System"],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Winlator",
+      "repo": "brunodev85/Winlator",
+      "description": "Android application for running Windows applications with Wine and Box86/Box64",
+      "icon": "https://raw.githubusercontent.com/brunodev85/Winlator/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": ["Games"],
+      "license": "MIT"
+    }
+  ],
+  "repo_config": {
+    "name": "F-Droid Forwarder Repository",
+    "description": "Custom F-Droid repository with auto-updating apps from GitHub releases",
+    "url": "https://repo.meowery.eu/repo",
+    "icon": "icon.png"
+  }
+}

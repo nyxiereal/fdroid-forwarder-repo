@@ -1,0 +1,31 @@
+services:
+  fdroid-forwarder:
+    build: .
+    image: fdroid-forwarder:latest
+    container_name: fdroid-forwarder
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./apps.json:/app/apps.json:ro
+      # Uncomment if you have a keystore for signing
+      - ./keystore.p12:/app/keystore.p12:ro
+      # Persist repo data between restarts
+      - fdroid-repo:/app/repo
+    environment:
+      - UPDATE_INTERVAL_HOURS=12
+      - GITHUB_TOKEN=${GITHUB_TOKEN:-}
+      # Signing config (uncomment if using keystore)
+      - SIGN_INDEX=1
+      - STOREPASS=fdroid
+      - KEYPASS=fdroid
+      - KEYALIAS=fdroid
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/health')"]
+      interval: 5m
+      timeout: 10s
+      start_period: 60s
+      retries: 3
+
+volumes:
+  fdroid-repo:

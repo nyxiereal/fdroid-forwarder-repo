@@ -1,0 +1,14 @@
+bin
+lib
+lib64
+metadata
+repo
+share
+temp
+.lock
+CACHEDIR.TAG
+keystore.p12
+icons
+include
+__pycache__
+*.pyc
